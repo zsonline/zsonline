@@ -1,11 +1,11 @@
 {
   "require": {
-    "craftcms/ckeditor": "^5.7.0",
+    "craftcms/ckeditor": "^5.8.0",
     "craftcms/cms": "^5.11.3",
     "nystudio107/craft-vite": "^5.0.2",
     "putyourlightson/craft-sprig": "^3.7.3",
     "twig/html-extra": "^3.0.0",
-    "verbb/comments": "^3.0.17",
+    "verbb/comments": "^3.0.19",
     "vlucas/phpdotenv": "^5.4.0"
   },
   "require-dev": {
