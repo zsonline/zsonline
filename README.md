@@ -2,110 +2,134 @@
 
 Website of Zürcher Studierendenzeitung, the independent student newspaper for the University of Zurich and ETH Zurich.
 
-1. [Installing Locally](#installing-locally)
-2. [Developing Locally](#developing-locally)
-3. [Setting Up Production](#setting-up-production)
-4. [Updating Production](#updating-production)
+The website is built with [Craft CMS](https://craftcms.com/). The [Craft documentation](https://craftcms.com/docs/) explains how the CMS works and how the repository is structured.
 
 ## Installing Locally
 
-We recommend using [DDEV](https://ddev.readthedocs.io/en/stable/) for local development.
+The local setup uses [DDEV](https://ddev.readthedocs.io/en/stable/). Install it first and open a terminal in the project directory.
 
-1. Install DDEV and open a terminal in the project directory. Start all containers by running:
+1. Start the containers:
 
    ```bash
    ddev start
    ```
 
-2. Install all PHP dependencies with the following command:
-
-   ```bash
-   ddev composer install
-   ```
-
-3. Create a `.env` file by copying the example file:
+2. Create a `.env` file from the example file:
 
    ```bash
    cp .env.example.dev .env
    ```
 
-4. Install Craft CMS. When asked to enter the site name, site URL, and site language, keep the default values:
+3. Install the PHP dependencies:
+
+   ```bash
+   ddev composer install
+   ```
+
+4. Set up the database. To work with real content, restore a snapshot of the production database:
+
+   ```bash
+   ddev craft db/restore ./snapshot.sql
+   ```
+
+   To start with an empty site instead, install Craft CMS. When it asks for the site name, site URL and site language, keep the default values:
 
    ```bash
    ddev craft install
    ```
 
-   Once installed, you can visit the control panel at [https://zs.ddev.site/admin/](https://zs.ddev.site/admin/).
-
-5. Check that Craft CMS has not overwritten any configuration files. If it has, revert the changes. Then apply the project configuration:
+5. Run `git status`. If the previous step changed any files in `config/`, revert them:
 
    ```bash
-   ddev craft project-config/apply
+   git checkout -- config
    ```
+
+6. Apply pending migrations and the project configuration:
+
+   ```bash
+   ddev craft up
+   ```
+
+The control panel is now at [https://zs.ddev.site/admin/](https://zs.ddev.site/admin/).
 
 ## Developing Locally
 
-The website is built with [Craft CMS](https://craftcms.com/). You can consult the [Craft documentation](https://craftcms.com/docs/) to learn more about how the CMS works and how the repository is structured.
-
-1. Install the Node.js dependencies in your development environment:
+1. Install the Node.js dependencies:
 
    ```bash
    ddev npm install
    ```
 
-2. Start the development server, which includes hot module replacement, by running:
+2. Start the development server. It updates the page when you change styles, scripts or templates:
 
    ```bash
    ddev npm run dev
    ```
 
-3. When you are finished developing, build the assets so they can be used in production:
+3. When you are done, build the assets:
 
    ```bash
    ddev npm run build
    ```
 
+   Commit the files in `web/dist/`. The production server does not build assets itself.
+
 ## Setting Up Production
 
-1. Clone the repository to your production server. The instructions assume the server runs Apache or LiteSpeed.
+The server must run Apache or LiteSpeed, because the website relies on `web/.htaccess`.
 
-2. Install all PHP dependencies by running:
+1. Clone the repository to the server. Point the web server's document root to the `web/` directory.
 
-   ```bash
-   php craft install
-   ```
-
-3. Create a `.env` file using the example file as a template:
+2. Create a `.env` file from the example file:
 
    ```bash
    cp .env.example.production .env
    ```
 
-   Add the license information from the [Craft Console](https://console.craftcms.com/).
+   Add the license keys from the [Craft Console](https://console.craftcms.com/).
 
-4. Import a database snapshot and manually copy all assets into their respective directories (for example, `./web/assets/images/`):
+3. Install the PHP dependencies:
+
+   ```bash
+   composer install --no-dev
+   ```
+
+4. Restore a database snapshot:
 
    ```bash
    php craft db/restore ./snapshot.sql
    ```
 
+   Copy the assets into their directories by hand, for example `web/assets/images/`.
+
+5. Apply pending migrations and the project configuration:
+
+   ```bash
+   php craft up
+   ```
+
 ## Updating Production
 
-1. Pull the latest changes from the repository:
+1. Pull the latest changes:
 
    ```bash
    git pull
    ```
 
-2. Install any new PHP dependencies:
+2. Install the PHP dependencies:
 
    ```bash
-   composer install
+   composer install --no-dev
    ```
 
-3. Apply new database migrations and project configuration updates:
+3. Apply pending migrations and the project configuration:
 
    ```bash
-   php craft migrate/all
-   php craft project-config/apply
+   php craft up
+   ```
+
+4. Clear the caches:
+
+   ```bash
+   php craft clear-caches/all
    ```
