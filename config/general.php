@@ -17,6 +17,7 @@ return GeneralConfig::create()
     ->defaultWeekStartDay(1)
     ->devMode(App::env('DEV_MODE') ?? false)
     ->disallowRobots(App::env('DEV_MODE') ?? false)
+    ->enableTwigSandbox()
     ->errorTemplatePrefix('_pages/')
     ->limitAutoSlugsToAscii(true)
 
