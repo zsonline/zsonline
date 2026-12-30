@@ -41,7 +41,7 @@ email:
   replyToEmail: null
   template: ''
   transportSettings:
-    command: '/usr/local/bin/mailpit sendmail -t --smtp-addr 127.0.0.1:1025'
+    command: null
   transportType: craft\mail\transportadapters\Sendmail
 fs:
   public:
