@@ -16,7 +16,9 @@ permissions:
   - 'changeauthorforpeerentries:c6375497-b7f2-4761-b74b-96fd072a5a6f' # Subscriptions
   - comments-delete
   - comments-edit
+  - comments-moderate
   - comments-trash
+  - comments-view
   - 'createentries:09f3e7d3-dd38-4d06-ac5c-fbff3a017d92' # Issues
   - 'createentries:2ef3f3d8-ae1c-480e-a51b-db580170d832' # Formats
   - 'createentries:4ce497c4-83db-4505-966c-25ac2477e7fb' # Ads

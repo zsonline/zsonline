@@ -1,4 +1,4 @@
-dateModified: 1798659067
+dateModified: 1798660801
 elementSources:
   craft\elements\User:
     -
@@ -168,43 +168,57 @@ plugins:
     edition: standard
     enabled: true
     licenseKey: $PLUGIN_COMMENTS_LICENSE
-    schemaVersion: 1.2.2
+    schemaVersion: 4.0.14
     settings:
+      accentColor: ''
+      allowAttachments: false
       allowFlagging: false
       allowGuest: true
       allowGuestFlagging: false
       allowGuestVoting: false
-      allowVoting: false
+      allowMentions: true
+      attachmentExtensions:
+        - jpg
+        - jpeg
+        - png
+        - gif
+        - webp
+        - pdf
+      attachmentMaxSize: 10
+      attachmentSubpath: ''
+      attachmentVolume: null
+      authorEditWindow: null
+      authoringMode: plain
       autoCloseDays: null
       closed: false
-      defaultQueryStatus:
-        - approved
-      downvoteCommentLimit: 5
+      corners: round
+      downvoteCommentLimit: '5'
       enableGravatar: false
-      enableSpamChecks: true
-      flaggedCommentLimit: 5
+      flaggedCommentLimit: '5'
+      font: site
+      giphyApiKey: null
+      giphyEnabled: false
+      giphyLimit: 24
+      giphyRating: g
       guestNotice: null
       guestRequireEmailName: true
       guestShowEmailName: true
-      hideVotingForThreshold: false
-      indexSidebarGroup: true
-      indexSidebarIndividualElements: false
-      indexSidebarLimit: 25
+      holdFirstComments: false
+      interactionMode: none
+      loadMode: visible
       maxReplyDepth: '2'
       maxUserComments: null
+      memberTokenKey: null
+      memberTokenPreviousKey: null
+      moderatorExcluded: true
       moderatorUserGroup: 4a5cdf1b-642d-4a37-854f-c3b1168bea2d # Editors
-      notificationAdminEnabled: false
-      notificationAuthorEnabled: false
-      notificationFlaggedEnabled: false
-      notificationModeratorApprovedEnabled: false
-      notificationModeratorEnabled: false
-      notificationReplyEnabled: true
-      notificationSubscribeAuto: false
-      notificationSubscribeCommentEnabled: false
-      notificationSubscribeDefault: false
-      notificationSubscribeEnabled: false
+      orderBy: desc
       outputDefaultCss: true
       outputDefaultJs: true
+      ownerBadgeLabel: Author
+      participantNotifications:
+        - reply
+        - mention
       permissions:
         __assoc__:
           -
@@ -221,26 +235,64 @@ plugins:
             - craft\elements\User
             - ''
       placeholderAvatar: null
-      recaptchaEnabled: false
-      recaptchaKey: null
-      recaptchaMinScore: 0.5
-      recaptchaSecret: null
+      pluginName: Comments
+      reportReasons:
+        -
+          __assoc__:
+            -
+              - label
+              - Spam
+            -
+              - description
+              - 'Ads, scams or links that don’t belong'
+            -
+              - value
+              - spam
+        -
+          __assoc__:
+            -
+              - label
+              - 'Harassment or abuse'
+            -
+              - description
+              - 'Attacks or insults aimed at a person'
+            -
+              - value
+              - harassment
+        -
+          __assoc__:
+            -
+              - label
+              - Off-topic
+            -
+              - description
+              - 'Not about this post'
+            -
+              - value
+              - off-topic
+        -
+          __assoc__:
+            -
+              - label
+              - Other
+            -
+              - description
+              - 'Tell the moderators below'
+            -
+              - value
+              - other
       requireModeration: true
-      securityBanned: null
-      securityFlooding: null
-      securityMatchExact: false
       securityMaxLength: '500'
-      securityModeration: null
-      securitySpamlist: null
-      showAvatar: true
-      showCustomFieldInstructions: false
-      showCustomFieldNames: false
+      showAuthorScore: true
+      showAvatar: false
       showTimeAgo: true
-      sortDefaultDirection: asc
-      sortDefaultKey: structure
-      structureUid: f486528b-59df-4701-b1fe-60e57aba4126
+      sortDefaultDirection: desc
+      sortDefaultKey: commentDate
+      staffBadgeLabel: null
+      subscriptionDefault: none
       templateEmail: null
-      templateFolderOverride: null
+      theme: light
+      useCssLayers: false
       useQueueForNotifications: true
   sprig:
     edition: standard

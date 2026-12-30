@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "67c32bd474599860f2e39507132beae2",
+    "content-hash": "5d0127e7851cfba2262183902a323e53",
     "packages": [
         {
             "name": "bacon/bacon-qr-code",
@@ -5379,6 +5379,62 @@
             "time": "2023-11-23T14:11:29+00:00"
         },
         {
+            "name": "scrivo/highlight.php",
+            "version": "v9.18.1.10",
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/scrivo/highlight.php/zipball/850f4b44697a2552e892ffe71490ba2733c2fc6e",
+                "reference": "850f4b44697a2552e892ffe71490ba2733c2fc6e",
+                "shasum": ""
+            },
+            "require": {
+                "ext-json": "*",
+                "php": ">=5.4"
+            },
+            "suggest": {
+                "ext-mbstring": "Allows highlighting code with unicode characters and supports language with unicode keywords"
+            },
+            "type": "library",
+            "autoload": {
+                "files": [
+                    "HighlightUtilities/functions.php"
+                ],
+                "psr-0": {
+                    "Highlight\\": "",
+                    "HighlightUtilities\\": ""
+                }
+            },
+            "license": [
+                "BSD-3-Clause"
+            ],
+            "authors": [
+                {
+                    "name": "Geert Bergman",
+                    "homepage": "http://www.scrivo.org/",
+                    "role": "Project Author"
+                },
+                {
+                    "name": "Vladimir Jimenez",
+                    "homepage": "https://allejo.io",
+                    "role": "Maintainer"
+                },
+                {
+                    "name": "Martin Folkers",
+                    "homepage": "https://twobrain.io",
+                    "role": "Contributor"
+                }
+            ],
+            "description": "Server side syntax highlighter that supports 185 languages. It's a PHP port of highlight.js",
+            "keywords": [
+                "code",
+                "highlight",
+                "highlight.js",
+                "highlight.php",
+                "syntax"
+            ],
+            "time": "2022-12-17T21:53:22+00:00"
+        },
+        {
             "name": "seld/cli-prompt",
             "version": "1.0.4",
             "dist": {
@@ -5419,6 +5475,72 @@
                 "prompt"
             ],
             "time": "2020-12-15T21:32:01+00:00"
+        },
+        {
+            "name": "spatie/shiki-php",
+            "version": "2.4.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/spatie/shiki-php.git",
+                "reference": "b8b0ca32d3a82bc5c533e68ffab96c5d4ec1b9ba"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/spatie/shiki-php/zipball/b8b0ca32d3a82bc5c533e68ffab96c5d4ec1b9ba",
+                "reference": "b8b0ca32d3a82bc5c533e68ffab96c5d4ec1b9ba",
+                "shasum": ""
+            },
+            "require": {
+                "ext-json": "*",
+                "php": "^8.0",
+                "symfony/process": "^5.4|^6.4|^7.1|^8.0"
+            },
+            "require-dev": {
+                "friendsofphp/php-cs-fixer": "^v3.0",
+                "pestphp/pest": "^1.8",
+                "phpunit/phpunit": "^9.5",
+                "spatie/pest-plugin-snapshots": "^1.1",
+                "spatie/ray": "^1.10"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Spatie\\ShikiPhp\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Rias Van der Veken",
+                    "email": "rias@spatie.be",
+                    "role": "Developer"
+                },
+                {
+                    "name": "Freek Van der Herten",
+                    "email": "freek@spatie.be",
+                    "role": "Developer"
+                }
+            ],
+            "description": "Highlight code using Shiki in PHP",
+            "homepage": "https://github.com/spatie/shiki-php",
+            "keywords": [
+                "shiki",
+                "spatie"
+            ],
+            "support": {
+                "source": "https://github.com/spatie/shiki-php/tree/2.4.0"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/spatie",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-04-27T14:27:52+00:00",
+            "published-time": "2026-04-27T14:28:22+00:00"
         },
         {
             "name": "spomky-labs/aes-key-wrap",
@@ -7599,7 +7721,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-29T16:15:09+00:00"
+            "time": "2026-12-29T16:15:09+00:00",
+            "published-time": "2026-12-30T11:10:45+00:00"
         },
         {
             "name": "symfony/property-access",
@@ -8755,17 +8878,87 @@
             "published-time": "2026-12-21T08:00:16+00:00"
         },
         {
-            "name": "verbb/base",
-            "version": "3.0.18",
+            "name": "ueberdosis/tiptap-php",
+            "version": "2.2.1",
             "source": {
                 "type": "git",
-                "url": "https://github.com/verbb/verbb-base.git",
-                "reference": "1d53b2b2dbb51a9dcb005bde5421b88fde620ae5"
+                "url": "https://github.com/ueberdosis/tiptap-php.git",
+                "reference": "242a7a150c1233a01622e050152699382fb20bea"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/verbb/verbb-base/zipball/1d53b2b2dbb51a9dcb005bde5421b88fde620ae5",
-                "reference": "1d53b2b2dbb51a9dcb005bde5421b88fde620ae5",
+                "url": "https://api.github.com/repos/ueberdosis/tiptap-php/zipball/242a7a150c1233a01622e050152699382fb20bea",
+                "reference": "242a7a150c1233a01622e050152699382fb20bea",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.0",
+                "scrivo/highlight.php": "^9.18",
+                "spatie/shiki-php": "^2.0"
+            },
+            "require-dev": {
+                "friendsofphp/php-cs-fixer": "^3.5",
+                "pestphp/pest": "^1.21",
+                "phpunit/phpunit": "^9.5",
+                "vimeo/psalm": "^4.3"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Tiptap\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Hans Pagel",
+                    "email": "humans@tiptap.dev",
+                    "role": "Developer"
+                }
+            ],
+            "description": "A PHP package to work with Tiptap output",
+            "homepage": "https://github.com/ueberdosis/tiptap-php",
+            "keywords": [
+                "prosemirror",
+                "tiptap",
+                "ueberdosis"
+            ],
+            "support": {
+                "issues": "https://github.com/ueberdosis/tiptap-php/issues",
+                "source": "https://github.com/ueberdosis/tiptap-php/tree/2.2.1"
+            },
+            "funding": [
+                {
+                    "url": "https://tiptap.dev/pricing",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/ueberdosis",
+                    "type": "github"
+                },
+                {
+                    "url": "https://opencollective.com/tiptap",
+                    "type": "open_collective"
+                }
+            ],
+            "time": "2026-10-19T10:48:00+00:00",
+            "published-time": "2026-10-19T11:01:15+00:00"
+        },
+        {
+            "name": "verbb/base",
+            "version": "3.2.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/verbb/verbb-base.git",
+                "reference": "706b352e5baa6c6532eee19c7b13fa8c5c73406d"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/verbb/verbb-base/zipball/706b352e5baa6c6532eee19c7b13fa8c5c73406d",
+                "reference": "706b352e5baa6c6532eee19c7b13fa8c5c73406d",
                 "shasum": ""
             },
             "require": {
@@ -8802,22 +8995,25 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-09-27T11:35:17+00:00"
+            "time": "2026-12-27T13:06:59+00:00",
+            "published-time": "2026-12-27T13:07:04+00:00"
         },
         {
             "name": "verbb/comments",
-            "version": "3.0.19",
+            "version": "4.4.1",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/verbb/comments/zipball/d093f1b81f54d5a252ab031edf250f3e6858933b",
-                "reference": "d093f1b81f54d5a252ab031edf250f3e6858933b",
+                "url": "https://api.github.com/repos/verbb/comments/zipball/5903196bf121974510587ab334b9720d441f1e16",
+                "reference": "5903196bf121974510587ab334b9720d441f1e16",
                 "shasum": ""
             },
             "require": {
-                "craftcms/cms": "^5.0.0",
+                "craftcms/cms": "^5.10.0",
                 "php": "^8.2",
                 "theiconic/name-parser": "^1.0",
-                "verbb/base": "^3.0.18"
+                "verbb/base": "^3.2.0",
+                "verbb/editor": "^1.0.4",
+                "verbb/protect": "^1.0.1"
             },
             "type": "craft-plugin",
             "extra": {
@@ -8855,7 +9051,121 @@
                 "docs": "https://github.com/verbb/comments",
                 "rss": "https://github.com/verbb/comments/commits/v2.atom"
             },
-            "time": "2026-09-30T09:40:00+00:00"
+            "time": "2026-12-27T22:27:26+00:00",
+            "published-time": "2026-12-27T22:27:39+00:00"
+        },
+        {
+            "name": "verbb/editor",
+            "version": "1.0.4",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/verbb/editor.git",
+                "reference": "330b88ad992ba239d99060b48fab8dfcea5cf2f5"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/verbb/editor/zipball/330b88ad992ba239d99060b48fab8dfcea5cf2f5",
+                "reference": "330b88ad992ba239d99060b48fab8dfcea5cf2f5",
+                "shasum": ""
+            },
+            "require": {
+                "craftcms/cms": "^5.10.0",
+                "php": "^8.2",
+                "ueberdosis/tiptap-php": "^2.1.1",
+                "verbb/base": "^3.0.19"
+            },
+            "require-dev": {
+                "pestphp/pest": "^3.8",
+                "pestphp/pest-plugin": "^3.0",
+                "vlucas/phpdotenv": "^5.6"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "verbb\\editor\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Verbb",
+                    "homepage": "https://verbb.io"
+                }
+            ],
+            "description": "A Craft-native frontend rich-text editor foundation.",
+            "support": {
+                "docs": "https://verbb.io/packages/editor",
+                "email": "support@verbb.io",
+                "issues": "https://github.com/verbb/editor/issues?state=open",
+                "rss": "https://github.com/verbb/editor/commits/craft-5.atom",
+                "source": "https://github.com/verbb/editor"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/verbb",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-27T09:04:55+00:00",
+            "published-time": "2026-12-27T09:05:00+00:00"
+        },
+        {
+            "name": "verbb/protect",
+            "version": "1.0.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/verbb/protect.git",
+                "reference": "7fa78c395d59c57596a485e36cc9f18dc1f91cee"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/verbb/protect/zipball/7fa78c395d59c57596a485e36cc9f18dc1f91cee",
+                "reference": "7fa78c395d59c57596a485e36cc9f18dc1f91cee",
+                "shasum": ""
+            },
+            "require": {
+                "craftcms/cms": "^5.10.0",
+                "php": "^8.2",
+                "verbb/base": "^3.0.0"
+            },
+            "require-dev": {
+                "pestphp/pest": "^3.8"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "verbb\\protect\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Verbb",
+                    "homepage": "https://verbb.io"
+                }
+            ],
+            "description": "Shared protection infrastructure for untrusted user-generated actions.",
+            "support": {
+                "docs": "https://github.com/verbb/protect",
+                "email": "support@verbb.io",
+                "issues": "https://github.com/verbb/protect/issues?state=open",
+                "rss": "https://github.com/verbb/protect/commits/craft-5.atom",
+                "source": "https://github.com/verbb/protect"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/verbb",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-12-27T10:07:47+00:00",
+            "published-time": "2026-12-27T10:07:53+00:00"
         },
         {
             "name": "vlucas/phpdotenv",

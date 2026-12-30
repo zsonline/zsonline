@@ -16,13 +16,10 @@
 <form class="comment-form form" sprig s-method="post" s-action="comments/comments/save">
     <input type="hidden" name="elementId" value="{{ entryId }}">
     <input type="hidden" name="siteId" value="{{ siteId }}">
-    {% if currentUser %}
-        <input type="hidden" name="userId" value="{{ currentUser.id ?? '' }}">
-    {% endif %}
     {% if parentId %}
-        <input type="hidden" name="newParentId" value="{{ parentId }}">
+        <input type="hidden" name="parentId" value="{{ parentId }}">
     {% endif %}
-    {{ craft.comments.protect() }}
+    {{ craft.comments.protect(entryId, siteId) }}
 
     <fieldset class="form__fields">
         {% if not currentUser %}
@@ -42,7 +39,8 @@
 
         <div class="form__field">
             <label for="comment-form__comment">Kommentar:</label>
-            {{ _self.errorList(comment.getErrors('comment')) }}
+            {% set fieldErrors = comment.getErrors('name')|merge(comment.getErrors('email')) %}
+            {{ _self.errorList(comment.getErrors('comment')|filter(error => error not in fieldErrors)) }}
             <textarea id="comment-form__comment" name="fields[comment]" required>{{ comment.comment ?? '' }}</textarea>
         </div>
     </fieldset>

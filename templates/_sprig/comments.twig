@@ -7,11 +7,10 @@
 
     {% set comments = craft.comments.fetch()
         .ownerId(entryId)
-        .level(1)
-        .with([
-            'children'
-        ])
-        .collect() %}
+        .siteId(siteId)
+        .parentId(':empty:')
+        .orderBy('commentDate asc, elements.id asc')
+        .all() %}
 
     <ul class="comments">
         <li>
@@ -24,14 +23,16 @@
         </li>
 
         {% for comment in comments %}
+            {% set replies = comment.getReplies().orderBy('commentDate asc, elements.id asc').all() %}
+
             <li>
                 {{ comment({
                     comment: comment
                 }) }}
 
-                {% if comment.children|length > 0 %}
+                {% if replies|length > 0 %}
                     <ul class="comments__replies comments__replies--indent">
-                        {% for reply in comment.children %}
+                        {% for reply in replies %}
                             <li>
                                 {{ comment({
                                     comment: reply,
@@ -43,8 +44,8 @@
                 {% endif %}
 
                 <div class="{{ html_classes('comments__reply', {
-                    'comments__reply--replies': comment.children|length > 0,
-                    'comments__replies--indent': comment.children|length > 0
+                    'comments__reply--replies': replies|length > 0,
+                    'comments__replies--indent': replies|length > 0
                 }) }}">
                     {{ button({
                         label: 'Antworten',

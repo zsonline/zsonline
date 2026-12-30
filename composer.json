@@ -5,7 +5,7 @@
     "nystudio107/craft-vite": "^5.0.2",
     "putyourlightson/craft-sprig": "^3.7.4",
     "twig/html-extra": "^3.0.0",
-    "verbb/comments": "^3.0.19",
+    "verbb/comments": "^4.4.1",
     "vlucas/phpdotenv": "^5.4.0"
   },
   "require-dev": {

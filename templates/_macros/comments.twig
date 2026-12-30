@@ -11,10 +11,10 @@
     }) }}">
         <div class="comment__meta">
             {% if args.comment.isGuest() %}
-                <span class="comment__name">{{ args.comment.author.fullName }}</span>
+                <span class="comment__name">{{ args.comment.getAuthorName() }}</span>
             {% else %}
                 <span class="comment__name comment__name--verified">
-                    {{ args.comment.author.fullName }}
+                    {{ args.comment.getAuthorName() }}
                     {{ icon({
                         name: 'check'
                     }) }}
@@ -22,6 +22,6 @@
             {% endif %}
             <span class="comment__date">{{ args.comment.commentDate|date('j. F Y') }}</span>
         </div>
-        <p class="comment__comment">{{ args.comment.comment }}</p>
+        <p class="comment__comment">{{ args.comment.getComment() }}</p>
     </div>
 {% endmacro %}

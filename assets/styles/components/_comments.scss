@@ -87,6 +87,10 @@
 }
 
 .comment-form {
+  [data-comments-protection] {
+    display: none;
+  }
+
   &__user {
     display: flex;
     gap: 0.5em;
