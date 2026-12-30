@@ -42,6 +42,7 @@ fieldLayouts:
 fs: public
 handle: ads
 name: Ads
+propagationMethod: custom
 sortOrder: 7
 subpath: ads
 titleTranslationKeyFormat: null

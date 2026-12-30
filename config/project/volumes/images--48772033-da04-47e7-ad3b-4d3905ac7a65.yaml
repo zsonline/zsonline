@@ -76,6 +76,7 @@ fieldLayouts:
 fs: public
 handle: images
 name: Images
+propagationMethod: custom
 sortOrder: 2
 subpath: images
 titleTranslationKeyFormat: null

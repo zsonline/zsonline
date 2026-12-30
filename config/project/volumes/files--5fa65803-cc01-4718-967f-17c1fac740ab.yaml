@@ -42,6 +42,7 @@ fieldLayouts:
 fs: public
 handle: files
 name: Files
+propagationMethod: custom
 sortOrder: 5
 subpath: files
 titleTranslationKeyFormat: null

@@ -1,4 +1,4 @@
-dateModified: 1789919796
+dateModified: 1798659067
 elementSources:
   craft\elements\User:
     -
@@ -255,5 +255,5 @@ system:
   live: true
   name: 'Zürcher Studierendenzeitung'
   retryDuration: null
-  schemaVersion: 5.11.0.2
+  schemaVersion: 5.12.0.2
   timeZone: Europe/Zurich
